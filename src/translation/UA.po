@@ -136692,12 +136692,20 @@ msgstr "Nie mona dosign celu."
 msgid "INTERFACE@TRADE_ROUTE@ESTABLISH_TITLE"
 msgstr "Ustanw szlak handlowy z: {STR_TargetName}"
 
+msgid "INTERFACE@TRADE_ROUTE@HEADER_INCOMING"
+msgstr "Przybywajce szlaki handlowe"
+
 msgid "INTERFACE@TRADE_ROUTE@ROUTE_ESCORTS"
 msgstr "Eskorty handlowe^pfn{1}pfa{2}"
 
 msgid "INTERFACE@TRADE_ROUTE@SUBHEADER_FREE_CITY"
 msgstr ""
 "[hyperlink,GLOBAL.TradeRouteConcept]Szlak handlowy[/hyperlink] z [hyperlink,GLOBAL.IndependentCityConcept]wolnym miastem[/hyperlink]"
+
+msgid "INTERFACE@TRADE_ROUTE@SUBHEADER_INCOMING"
+msgstr ""
+"[hyperlink,GLOBAL.TradeRouteConcept]Szlak handlowy[/hyperlink] ustanowiony przez miasto innego "
+"[hyperlink,GLOBAL.EmpireConcept]imperium[/hyperlink]"
 
 msgid "INTERFACE@TRADE_ROUTE@SUBHEADER_OTHER_EMPIRE"
 msgstr ""
