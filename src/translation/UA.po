@@ -25,7 +25,7 @@ msgid "ABILITYREQ@DEBUFF@NAME"
 msgstr "Ослаблення^n"
 
 msgid "ABILITYREQ@MAGIC@NAME"
-msgstr "Магія^f"
+msgstr "Магія"
 
 msgid "ABILITYREQ@MOVEMENT@NAME"
 msgstr "Рух"
