@@ -5043,11 +5043,8 @@ msgstr ""
 "стратегічній мапі, якщо принаймні одна армія Шад'раї знаходиться в радіусі {INT_Range} [range/], існує {INT_Chance}% на астральне "
 "створіння аналогічної сили, яке з’явиться під контролем найближчих Шад'раї (обирається випадково, якщо їх більше одного).[/bulletlist]"
 
-#, fuzzy
 msgid "CAMPAIGN@ORDER_REALM@ASTRAL_ISLANDS_TRAIT@DESCRIPTION"
-msgstr ""
-"Це царство було вирване з реальності в давні часи. Астральна порожнеча пронизує ці землі, розколюючи поверхню цього світу.[br/]"
-"[br/]Астральні розломи — єдиний вид зараження, що існує в цьому царстві."
+msgstr "Це царство було вирване з реальності в давні часи. Астральна порожнеча пронизує ці землі, розколюючи поверхню цього світу.[br/][br/]Астральні розломи — єдиний вид зараження, що існує в цьому царстві."
 
 msgid "CAMPAIGN@ORDER_REALM@ASTRAL_ISLANDS_TRAIT@NAME"
 msgstr "Розбитий вітер"
@@ -110391,10 +110388,9 @@ msgstr "{payment} / {offer} на {duration}[turn/]"
 msgid "INTERFACE@HOUSE_TRADE@TEXT_FREE"
 msgstr "Отримує {offer} на {duration} [turn/]"
 
-#, fuzzy
 #| msgid "INTERFACE@HOUSE_TRADE@TEXT"
 msgid "INTERFACE@HOUSE_TRADE@TEXT_INSTANT"
-msgstr "{payment} / {offer} на {duration}[turn/]"
+msgstr "Купити {offer} за {payment}"
 
 msgid "INTERFACE@HOUSE_TREATY@BROKEN_CANTAFFORD"
 msgstr "Недостатньо коштів для підтримання договору"
@@ -112650,13 +112646,9 @@ msgstr "[hyperlink,GLOBAL.LithylTrueLoreConcept]Літіль, Ткачка Но�
 msgid "INTERFACE@LORE_CONCEPT@LITHYL_TRUE@NAME"
 msgstr "Літіль, Ткачка Ночі^f (справжня форма)"
 
+#, fuzzy
 msgid "INTERFACE@LORE_CONCEPT@LORDS@BHAJIF_RACE@BIO"
-msgstr ""
-"Niezalenie od tego, czy trzeba odkry staroytny artefakt, czy zbada kosmiczne wydarzenie, Wdrowiec jest zawsze gotowy. Wielu zastanawia "
-"si, czy poda za [hyperlink,GLOBAL.AstralFlowsLoreConcept]astralnymi przepywami[/hyperlink] ku fortunie, czy te to fortuna poda za nim. "
-"Czy jest m, czy pomieniem?[br/][br/]Bhajif nazywa tych, ktrzy id za nim w lad, Zaginionymi Podrnikami, poniewa krocz ladami czowieka "
-"bez kierunku. Kiedy jego zwolennicy pytaj Bhajifa, jak ciek powinni poda, zawsze odpowiada: Wdrowcy, nie ma cieki, bo cieka powstaje "
-"poprzez chodzenie."
+msgstr "Niezalenie od tego, czy trzeba odkry staroytny artefakt, czy zbada kosmiczne wydarzenie, Wdrowiec jest zawsze gotowy. Wielu zastanawia si, czy poda za [hyperlink,GLOBAL.AstralFlowsLoreConcept]astralnymi przepywami[/hyperlink] ku fortunie, czy te to fortuna poda za nim. Czy jest m, czy pomieniem?[br/][br/]Bhajif nazywa tych, ktrzy id za nim w lad, Zaginionymi Podrnikami, poniewa krocz ladami czowieka bez kierunku. Kiedy jego zwolennicy pytaj Bhajifa, jak ciek powinni poda, zawsze odpowiada: Wdrowcy, nie ma cieki, bo cieka powstaje poprzez chodzenie."
 
 msgid "INTERFACE@LORE_CONCEPT@LOST_MAGE@DESCRIPTION"
 msgstr ""
