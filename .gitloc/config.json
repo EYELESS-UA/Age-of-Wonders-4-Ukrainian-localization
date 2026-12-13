@@ -1,0 +1,30 @@
+{
+  "project_name": "Age of Wonders 4",
+  "source_locale": "en",
+  "target_locales": [
+    "uk"
+  ],
+  "files": [
+    {
+      "id": "game",
+      "parser": "gettext_mo",
+      "source_path": "src/source/EN.MO",
+      "target_path_template": "src/translation/UA.po"
+    }
+  ],
+  "qa_rules": {
+    "variable_patterns": [
+      "\\{[A-Za-z_][\\w.]*\\}",
+      "%[sd]"
+    ],
+    "ignore_patterns": [
+      "<<[A-Za-z]+(?::[A-Za-z]+)*:",
+      ">>",
+      "\\^[a-z]*(?:\\{\\d+\\}[a-z]*)*",
+      "\\[/?hyperlink[^\\]]*\\]",
+      "\\{GLOBAL\\.[\\w.]*Hyperlink\\}"
+    ],
+    "check_trailing_punctuation": false,
+    "block_commit_on_error": false
+  }
+}
