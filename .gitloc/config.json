@@ -1,18 +1,28 @@
 {
   "project_name": "Age of Wonders 4",
   "source_locale": "en",
-  "target_locales": ["uk"],
+  "target_locales": [
+    "uk"
+  ],
   "git": {
-    "base_branch": "main",
+    "base_branch": "develop",
     "working_branch_template": "l10n/{locale}-{username}",
-    "require_pr_for_roles": ["translator"]
-  },  
+    "require_pr_for_roles": [
+      "translator"
+    ]
+  },
   "files": [
     {
       "id": "game",
       "parser": "gettext_mo",
       "source_path": "src/source/EN.MO",
       "target_path_template": "src/translation/UA.po"
+    },
+    {
+      "id": "EN",
+      "parser": "gettext_mo",
+      "source_path": "src/source/EN.MO",
+      "target_path_template": "{locale}/UA.po"
     }
   ],
   "qa_rules": {
