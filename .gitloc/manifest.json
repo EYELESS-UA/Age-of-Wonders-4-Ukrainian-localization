@@ -12,17 +12,6 @@
   ],
   "assignments": [
     {
-      "id": "task_house_trade_instant",
-      "assignee": "EYELESS-UA",
-      "locale": "uk",
-      "file_id": "game",
-      "scope": {
-        "type": "key_prefix",
-        "value": "INTERFACE@HOUSE_TRADE@TEXT_INSTANT"
-      },
-      "status": "pending"
-    },
-    {
       "id": "task_lore_bhajif_bio",
       "assignee": "EYELESS-UA",
       "locale": "uk",
@@ -30,28 +19,6 @@
       "scope": {
         "type": "key_prefix",
         "value": "INTERFACE@LORE_CONCEPT@LORDS@BHAJIF_RACE@BIO"
-      },
-      "status": "pending"
-    },
-    {
-      "id": "task_tome_cold_dark_skill4",
-      "assignee": "EYELESS-UA",
-      "locale": "uk",
-      "file_id": "game",
-      "scope": {
-        "type": "key_prefix",
-        "value": "TOME_COLD_DARK@SKILL4@PROPERTY@DESCRIPTION"
-      },
-      "status": "pending"
-    },
-    {
-      "id": "task_tome_exaltation_skill4",
-      "assignee": "EYELESS-UA",
-      "locale": "uk",
-      "file_id": "game",
-      "scope": {
-        "type": "key_prefix",
-        "value": "TOME_EXALTATION@SKILL4@PROPERTY@DESCRIPTION"
       },
       "status": "pending"
     }
