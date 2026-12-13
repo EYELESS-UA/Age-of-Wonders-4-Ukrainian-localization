@@ -1,9 +1,12 @@
 {
   "project_name": "Age of Wonders 4",
   "source_locale": "en",
-  "target_locales": [
-    "uk"
-  ],
+  "target_locales": ["uk"],
+  "git": {
+    "base_branch": "main",
+    "working_branch_template": "l10n/{locale}-{username}",
+    "require_pr_for_roles": ["translator"]
+  },  
   "files": [
     {
       "id": "game",
