@@ -1041,24 +1041,30 @@ msgstr "Нехай орієнтир «Тернове Серце» терафор
 msgid "ACHIEVEMENTS@UNLOCKED_DESCRIPTION099"
 msgstr "Завершити завдання Втраченої душі"
 
+#, fuzzy
 msgid "ACHIEVEMENTS@UNLOCKED_DESCRIPTION100"
 msgstr "Здолати Вищого вампіра, будучи Чемпіоном класу рейнджера"
 
+#, fuzzy
 msgid "ACHIEVEMENTS@UNLOCKED_DESCRIPTION101"
 msgstr "Здолати Вищого вампіра, будучи Чемпіоном класу рейнджера"
 
 msgid "ACHIEVEMENTS@UNLOCKED_DESCRIPTION102"
 msgstr "Здолати Вищого вампіра, будучи Чемпіоном класу рейнджера"
 
+#, fuzzy
 msgid "ACHIEVEMENTS@UNLOCKED_DESCRIPTION103"
 msgstr "Здолати Вищого вампіра, будучи Чемпіоном класу рейнджера"
 
+#, fuzzy
 msgid "ACHIEVEMENTS@UNLOCKED_DESCRIPTION104"
 msgstr "Здолати Вищого вампіра, будучи Чемпіоном класу рейнджера"
 
+#, fuzzy
 msgid "ACHIEVEMENTS@UNLOCKED_DESCRIPTION105"
 msgstr "Здолати Вищого вампіра, будучи Чемпіоном класу рейнджера"
 
+#, fuzzy
 msgid "ACHIEVEMENTS@UNLOCKED_DESCRIPTION106"
 msgstr "Здолати Вищого вампіра, будучи Чемпіоном класу рейнджера"
 
@@ -1771,26 +1777,30 @@ msgstr "<<Hero{Заклинатель Світів/Заклинателька С
 msgid "AFFINITY_ASTRAL@PLAYER_FEMALE_TITLE_01"
 msgstr "Астральна Леді"
 
+#, fuzzy
 msgid "AFFINITY_ASTRAL@PLAYER_FEMALE_TITLE_01@GENDER"
-msgstr "^fl"
+msgstr "^f"
 
 msgid "AFFINITY_ASTRAL@PLAYER_FEMALE_TITLE_02"
 msgstr "Ефірна Леді"
 
+#, fuzzy
 msgid "AFFINITY_ASTRAL@PLAYER_FEMALE_TITLE_02@GENDER"
-msgstr "^fl"
+msgstr "^f"
 
 msgid "AFFINITY_ASTRAL@PLAYER_TITLE_01"
 msgstr "Астральний Лорд"
 
+#, fuzzy
 msgid "AFFINITY_ASTRAL@PLAYER_TITLE_01@GENDER"
-msgstr "^ml"
+msgstr "^m"
 
 msgid "AFFINITY_ASTRAL@PLAYER_TITLE_02"
 msgstr "Ефірний Лорд"
 
+#, fuzzy
 msgid "AFFINITY_ASTRAL@PLAYER_TITLE_02@GENDER"
-msgstr "^ml"
+msgstr "^m"
 
 msgid "AFFINITY_CHAOS@HERO_FEMALE_FIRSTNAME_01@NAME"
 msgstr "Варра"
@@ -2065,14 +2075,16 @@ msgstr "<<Hero{Безмежний/Безмежна}>>"
 msgid "AFFINITY_CHAOS@PLAYER_FEMALE_TITLE_01"
 msgstr "Княгиня Хаосу"
 
+#, fuzzy
 msgid "AFFINITY_CHAOS@PLAYER_FEMALE_TITLE_01@GENDER"
-msgstr "^fl"
+msgstr "^f"
 
 msgid "AFFINITY_CHAOS@PLAYER_TITLE_01"
 msgstr "Князь Хаосу"
 
+#, fuzzy
 msgid "AFFINITY_CHAOS@PLAYER_TITLE_01@GENDER"
-msgstr "^ml"
+msgstr "^m"
 
 msgid "AFFINITY_MATERIUM@HERO_FEMALE_FIRSTNAME_01@NAME"
 msgstr "Тера"
@@ -3292,8 +3304,9 @@ msgstr "Попередній Володар повернувся до влади
 msgid "ANCIENT_TREE_GUARDIAN_@HERO_FEMALE_TITLE_01"
 msgstr "Охоронниця"
 
+#, fuzzy
 msgid "ANCIENT_TREE_GUARDIAN_@HERO_FEMALE_TITLE_01@GENDER"
-msgstr "^fl"
+msgstr "^f"
 
 msgid "ARCHETYPE_DEATHKNIGHT@HERO_ADJECTIVE_01@NAME"
 msgstr "Вбивча^z"
@@ -3823,9 +3836,11 @@ msgstr ""
 "бонуси до доходів. Коли [hyperlink,GLOBAL.ProvinceConcept]провінцій[/hyperlink] приєднується до <<gen:c:{GLOBAL.CityConcept.Hyperlink}"
 ">>, вузли на їхній території також приєднуються."
 
+#, fuzzy
 msgid "BACKFIRING_EFFECTS@STRATEGIC@RESOURCE_DEBUFF_PLAYER@DESCRIPTION"
 msgstr "Будівля, яка займає провінцію та розширює володіння."
 
+#, fuzzy
 msgid "BACKFIRING_EFFECTS@STRATEGIC@SENSOR_BUFF_PLAYER@DESCRIPTION"
 msgstr "Будівля, яка займає провінцію та розширює володіння."
 
@@ -4024,9 +4039,11 @@ msgstr "Космічна догана^fa{1}fn{2}"
 msgid "BASE_ABILITY@MAGIC_REBUKE@PHYSICAL"
 msgstr "Докір сталі^fn{1}x{2}"
 
+#, fuzzy
 msgid "BASE_ABILITY@MAGIC_SPIKE@COSMOS"
 msgstr "Космічний шип^ma{1}mn{2"
 
+#, fuzzy
 msgid "BASE_ABILITY@MAGIC_SPIKE@PHYSICAL"
 msgstr "Космічний шип^ma{1}mn{2}"
 
@@ -4301,7 +4318,7 @@ msgid "CAMPAIGN@LORDS@CUSTOM_TITLE_1"
 msgstr "Демонічний князь"
 
 msgid "CAMPAIGN@LORDS@CUSTOM_TITLE_1@GENDER"
-msgstr "^ml"
+msgstr "^m"
 
 msgid "CAMPAIGN@LORDS@FRIKKA@BIO"
 msgstr ""
@@ -4320,7 +4337,7 @@ msgid "CAMPAIGN@LORDS@HERO_TITLE_1@TITLE"
 msgstr "Богиня-сирена^z"
 
 msgid "CAMPAIGN@LORDS@HERO_TITLE_1@TITLE@GENDER"
-msgstr "^fa{1}x{2}"
+msgstr "^f"
 
 msgid "CAMPAIGN@LORDS@LEADER_00@FIRST_NAME"
 msgstr "Хем^m"
@@ -174167,10 +174184,9 @@ msgstr "+{EXTRAS_RANGE_RANGE_BOOST>ADD>MaxRange} одиниць додатков
 msgid "UPGRADES@FIRE_RESISTANCE@NAME"
 msgstr "+{FIRE_RESISTANCE>REDUCTION>Fire} одиниць опору вогню"
 
+#, fuzzy
 msgid "UPGRADES@FIRE_RESISTANCE@STACK@DESCRIPTION"
-msgstr ""
-"Kada <<c:{GLOBAL.UnitConcept.Hyperlink}>> w tej <<loc:c:{GLOBAL.ArmyConcept}>> zyskuje +{ResistanceBonus} pkt. <<gen:c:"
-"{GLOBAL.FireResistanceConcept.Hyperlink}>>."
+msgstr "Kada <<c:{GLOBAL.UnitConcept.Hyperlink}>> w tej <<loc:c:{GLOBAL.ArmyConcept}>> zyskuje +{ResistanceBonus} pkt. <<gen:c:{GLOBAL.FireResistanceConcept.Hyperlink}>>."
 
 msgid "UPGRADES@FIRE_RESISTANCE@TOOLTIP"
 msgstr "+{FIRE_RESISTANCE>REDUCTION>Fire} одиниць <<gen:c:{GLOBAL.FireResistanceConcept.Hyperlink}>>"
@@ -174527,9 +174543,11 @@ msgstr ""
 msgid "UPGRADES_CORE_UNITPROPERTIES@MYTHIC_UNIT_WITH_ICON@NAME"
 msgstr "[unitMythic/] Міфічний юніт"
 
+#, fuzzy
 msgid "UPGRADES_CORE_UNITPROPERTIES@PENGUIN@DESCRIPTION"
 msgstr "Pingwinia jednostka."
 
+#, fuzzy
 msgid "UPGRADES_CORE_UNITPROPERTIES@PENGUIN@NAME"
 msgstr "Pingwin^mn"
 
@@ -174655,6 +174673,7 @@ msgstr "Павукоподібний юніт."
 msgid "UPGRADES_CORE_UNITPROPERTIES@SPIDER@NAME"
 msgstr "Павук"
 
+#, fuzzy
 msgid "UPGRADES_CORE_UNITPROPERTIES@SPIDER@TAG_NAME"
 msgstr "[unitSpider/] Pajk^mn"
 
@@ -174792,11 +174811,9 @@ msgstr "[unitPlant/] {LOC.UPGRADES_CORE_UNITPROPERTIES_HIGHLANDER@UNIT_TYPES@PLA
 msgid "UPGRADES_TEST_UNITPROPERTIES@BLOWPIPE@NAME"
 msgstr "Духова трубка"
 
+#, fuzzy
 msgid "UPGRADES_TEST_UNITPROPERTIES@BONE_WYVERN@DESCRIPTION"
-msgstr ""
-"Jednostka ma:[bulletlist][bullet/]<<acc:{GLOBAL.PROPERTIES.VERY_FAST_MOVEMENT.Hyperlink}>>.[bullet/]Typ jednostki: <<c:"
-"{GLOBAL.PROPERTIES.CAVALRY_GROUP.Hyperlink}>>.[bullet/]Ruch: <<c:{GLOBAL.PROPERTIES.FLYING_MOVEMENT.Hyperlink}>>.[bullet/]+{amount} "
-"pkt. <<gen:c:{GLOBAL.BlightResistanceConcept.Hyperlink}>>.[/bulletlist]"
+msgstr "Jednostka ma:[bulletlist][bullet/]<<acc:{GLOBAL.PROPERTIES.VERY_FAST_MOVEMENT.Hyperlink}>>.[bullet/]Typ jednostki: <<c:{GLOBAL.PROPERTIES.CAVALRY_GROUP.Hyperlink}>>.[bullet/]Ruch: <<c:{GLOBAL.PROPERTIES.FLYING_MOVEMENT.Hyperlink}>>.[bullet/]+{amount} pkt. <<gen:c:{GLOBAL.BlightResistanceConcept.Hyperlink}>>.[/bulletlist]"
 
 msgid "UPGRADES_TEST_UNITPROPERTIES@BULWARK_STANDARD@DESCRIPTION"
 msgstr ""
@@ -174912,18 +174929,19 @@ msgstr ""
 msgid "UPGRADES_TEST_UNITPROPERTIES@HEAVY_SHIELD@NAME"
 msgstr "Важкий щит"
 
+#, fuzzy
 msgid "UPGRADES_TEST_UNITPROPERTIES@KNIGHTS_CHALLENGE@DEBUFF_DESCRIPTION"
 msgstr "Ta jednostka zadaje -{KNIGHTS_CHALLENGE_LINK_TARGET_MODIFIER>ResolvedMultiplier}% obrae jednostce, ktra rzucia jej wyzwanie."
 
+#, fuzzy
 msgid "UPGRADES_TEST_UNITPROPERTIES@KNIGHTS_CHALLENGE@DEBUFF_NAME"
 msgstr "Wyzwanie^nn"
 
+#, fuzzy
 msgid "UPGRADES_TEST_UNITPROPERTIES@KNIGHTS_CHALLENGE@DESCRIPTION"
-msgstr ""
-"Rzu wyzwanie wybranej jednostce. Podczas jego trwania:[bulletlist][bullet/]Ta jednostka zadaje "
-"{KNIGHTS_CHALLENGE_CASTER_MODIFIER>ResolvedMultiplier}% wicej obrae celowi.[bullet/]Cel zadaje "
-"{KNIGHTS_CHALLENGE_LINK_TARGET_MODIFIER>ResolvedMultiplier}% mniej obrae tej jednostce.[/bulletlist]"
+msgstr "Rzu wyzwanie wybranej jednostce. Podczas jego trwania:[bulletlist][bullet/]Ta jednostka zadaje {KNIGHTS_CHALLENGE_CASTER_MODIFIER>ResolvedMultiplier}% wicej obrae celowi.[bullet/]Cel zadaje {KNIGHTS_CHALLENGE_LINK_TARGET_MODIFIER>ResolvedMultiplier}% mniej obrae tej jednostce.[/bulletlist]"
 
+#, fuzzy
 msgid "UPGRADES_TEST_UNITPROPERTIES@KNIGHTS_CHALLENGE@NAME"
 msgstr "Wyzwanie rycerza^nn{1}x{2}"
 
@@ -175231,21 +175249,21 @@ msgstr "Мисливський арбалет^n"
 msgid "UPGRADES_TEST_UNITPROPERTIES@WEAPON@HUNTER_SPIDER_MOUNT"
 msgstr "Верховий павук-мисливець^n"
 
+#, fuzzy
 msgid "UPGRADES_TEST_UNITPROPERTIES@WEAPON@INFERNAL_JUGGERNAUT"
 msgstr "Wierzchowiec: Piekielny moloch^mn{1}ma{2}mn{3}"
 
+#, fuzzy
 msgid "UPGRADES_TEST_UNITPROPERTIES@WEAPON@INFERNAL_JUGGERNAUT@DESCRIPTION"
-msgstr ""
-"Jednostka zyskuje:[bulletlist][bullet/]Cech <<c:{GLOBAL.PROPERTIES.VERY_FAST_MOVEMENT.Hyperlink}>>.[bullet/]Typ jednostki <<c:"
-"{GLOBAL.PROPERTIES.CAVALRY_GROUP.Hyperlink}>>.[bullet/]Cech <<c:{GLOBAL.PROPERTIES.LARGE_TARGET.Hyperlink}>>.[/bulletlist]"
+msgstr "Jednostka zyskuje:[bulletlist][bullet/]Cech <<c:{GLOBAL.PROPERTIES.VERY_FAST_MOVEMENT.Hyperlink}>>.[bullet/]Typ jednostki <<c:{GLOBAL.PROPERTIES.CAVALRY_GROUP.Hyperlink}>>.[bullet/]Cech <<c:{GLOBAL.PROPERTIES.LARGE_TARGET.Hyperlink}>>.[/bulletlist]"
 
+#, fuzzy
 msgid "UPGRADES_TEST_UNITPROPERTIES@WEAPON@INFERNO_HOUND_MOUNT"
 msgstr "Wierzchowiec: Piekielny ogar^mn{1}ma{2}mn{3}"
 
+#, fuzzy
 msgid "UPGRADES_TEST_UNITPROPERTIES@WEAPON@INFERNO_HOUND_MOUNT@DESCRIPTION"
-msgstr ""
-"Jednostka zyskuje:[bulletlist][bullet/]Cech <<c:{GLOBAL.PROPERTIES.VERY_FAST_MOVEMENT.Hyperlink}>>.[bullet/]Typ jednostki <<c:"
-"{GLOBAL.PROPERTIES.CAVALRY_GROUP.Hyperlink}>>.[bullet/]Cech <<c:{GLOBAL.PROPERTIES.PACK_HUNTER.Hyperlink}>>.[/bulletlist]"
+msgstr "Jednostka zyskuje:[bulletlist][bullet/]Cech <<c:{GLOBAL.PROPERTIES.VERY_FAST_MOVEMENT.Hyperlink}>>.[bullet/]Typ jednostki <<c:{GLOBAL.PROPERTIES.CAVALRY_GROUP.Hyperlink}>>.[bullet/]Cech <<c:{GLOBAL.PROPERTIES.PACK_HUNTER.Hyperlink}>>.[/bulletlist]"
 
 msgid "UPGRADES_TEST_UNITPROPERTIES@WEAPON@JAVELIN"
 msgstr "Джавелін"
@@ -175290,6 +175308,7 @@ msgstr "Караюча булава^n"
 msgid "UPGRADES_TEST_UNITPROPERTIES@WEAPON@NIGHTMARE_MOUNT"
 msgstr "Верховий кошмар^n"
 
+#, fuzzy
 msgid "UPGRADES_TEST_UNITPROPERTIES@WEAPON@OBSIDIAN_WYVERN_MOUNT"
 msgstr "Wierzchowce: Wywerna obsydianowa^pmn{1}fn{2}fa{3}"
 
