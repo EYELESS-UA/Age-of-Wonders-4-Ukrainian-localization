@@ -1777,7 +1777,6 @@ msgstr "<<Hero{Заклинатель Світів/Заклинателька С
 msgid "AFFINITY_ASTRAL@PLAYER_FEMALE_TITLE_01"
 msgstr "Астральна Леді"
 
-#, fuzzy
 msgid "AFFINITY_ASTRAL@PLAYER_FEMALE_TITLE_01@GENDER"
 msgstr "^f"
 
