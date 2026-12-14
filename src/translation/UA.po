@@ -1043,30 +1043,30 @@ msgstr "Завершити завдання Втраченої душі"
 
 #, fuzzy
 msgid "ACHIEVEMENTS@UNLOCKED_DESCRIPTION100"
-msgstr "Здолати Вищого вампіра, будучи Чемпіоном класу рейнджера"
+msgstr "Переможіть імперію стародавніх вампірів, граючи за Чемпіона класу «Слідопит»"
 
 #, fuzzy
 msgid "ACHIEVEMENTS@UNLOCKED_DESCRIPTION101"
-msgstr "Здолати Вищого вампіра, будучи Чемпіоном класу рейнджера"
+msgstr "Зберіть місто кочівників 4-го рівня"
 
 msgid "ACHIEVEMENTS@UNLOCKED_DESCRIPTION102"
 msgstr "Здолати Вищого вампіра, будучи Чемпіоном класу рейнджера"
 
 #, fuzzy
 msgid "ACHIEVEMENTS@UNLOCKED_DESCRIPTION103"
-msgstr "Здолати Вищого вампіра, будучи Чемпіоном класу рейнджера"
+msgstr "Досягніть для юніта рангу «Піднесений»"
 
 #, fuzzy
 msgid "ACHIEVEMENTS@UNLOCKED_DESCRIPTION104"
-msgstr "Здолати Вищого вампіра, будучи Чемпіоном класу рейнджера"
+msgstr "Defeat a Fractured Infestation without casting any combat spells"
 
 #, fuzzy
 msgid "ACHIEVEMENTS@UNLOCKED_DESCRIPTION105"
-msgstr "Здолати Вищого вампіра, будучи Чемпіоном класу рейнджера"
+msgstr "Achieve a Cataclysm Victory"
 
 #, fuzzy
 msgid "ACHIEVEMENTS@UNLOCKED_DESCRIPTION106"
-msgstr "Здолати Вищого вампіра, будучи Чемпіоном класу рейнджера"
+msgstr "Own a city of a Harefolk faction with maximum population"
 
 msgid "ACHIEVEMENTS@UNLOCKED_DESCRIPTION107"
 msgstr "Завершіть «Секрети архімагів: Евермор»"
@@ -1783,21 +1783,18 @@ msgstr "^f"
 msgid "AFFINITY_ASTRAL@PLAYER_FEMALE_TITLE_02"
 msgstr "Ефірна Леді"
 
-#, fuzzy
 msgid "AFFINITY_ASTRAL@PLAYER_FEMALE_TITLE_02@GENDER"
 msgstr "^f"
 
 msgid "AFFINITY_ASTRAL@PLAYER_TITLE_01"
 msgstr "Астральний Лорд"
 
-#, fuzzy
 msgid "AFFINITY_ASTRAL@PLAYER_TITLE_01@GENDER"
 msgstr "^m"
 
 msgid "AFFINITY_ASTRAL@PLAYER_TITLE_02"
 msgstr "Ефірний Лорд"
 
-#, fuzzy
 msgid "AFFINITY_ASTRAL@PLAYER_TITLE_02@GENDER"
 msgstr "^m"
 
@@ -2074,14 +2071,12 @@ msgstr "<<Hero{Безмежний/Безмежна}>>"
 msgid "AFFINITY_CHAOS@PLAYER_FEMALE_TITLE_01"
 msgstr "Княгиня Хаосу"
 
-#, fuzzy
 msgid "AFFINITY_CHAOS@PLAYER_FEMALE_TITLE_01@GENDER"
 msgstr "^f"
 
 msgid "AFFINITY_CHAOS@PLAYER_TITLE_01"
 msgstr "Князь Хаосу"
 
-#, fuzzy
 msgid "AFFINITY_CHAOS@PLAYER_TITLE_01@GENDER"
 msgstr "^m"
 
@@ -3303,7 +3298,6 @@ msgstr "Попередній Володар повернувся до влади
 msgid "ANCIENT_TREE_GUARDIAN_@HERO_FEMALE_TITLE_01"
 msgstr "Охоронниця"
 
-#, fuzzy
 msgid "ANCIENT_TREE_GUARDIAN_@HERO_FEMALE_TITLE_01@GENDER"
 msgstr "^f"
 
@@ -3837,11 +3831,11 @@ msgstr ""
 
 #, fuzzy
 msgid "BACKFIRING_EFFECTS@STRATEGIC@RESOURCE_DEBUFF_PLAYER@DESCRIPTION"
-msgstr "Будівля, яка займає провінцію та розширює володіння."
+msgstr "Your {resourcetype} income is reduced by {percentage} for {duration} <<m:{GLOBAL.TurnConcept.Hyperlink}>>"
 
 #, fuzzy
 msgid "BACKFIRING_EFFECTS@STRATEGIC@SENSOR_BUFF_PLAYER@DESCRIPTION"
-msgstr "Будівля, яка займає провінцію та розширює володіння."
+msgstr "You gain infinite {GLOBAL.SensorRangeConcept.Hyperlink} for {duration} <<m:{GLOBAL.TurnConcept.Hyperlink}>>."
 
 msgid "BACKFIRING_EFFECTS@STRATEGIC@SPELL_DISCOUNT_PLAYER@DESCRIPTION"
 msgstr ""
