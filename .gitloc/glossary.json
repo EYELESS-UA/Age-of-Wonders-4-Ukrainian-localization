@@ -30,7 +30,17 @@
           "primary": "Годір"
         }
       }
+    },
+    {
+      "id": "term_unit",
+      "source": "Unit",
+      "case_sensitive": false,
+      "translations": {
+        "uk": {
+          "primary": "Юніт"
+        }
+      }
     }
   ],
-  "updated_at": "2026-12-13T07:13:10Z"
+  "updated_at": "2026-12-14T19:46:50Z"
 }
