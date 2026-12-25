@@ -83505,12 +83505,7 @@ msgid "DLC@SECRETSOFTHEARCHMAGES@LORDS@DADAYO@NAME"
 msgstr "DaDa Yuah^x{1}x{2}"
 
 msgid "DLC@SECRETSOFTHEARCHMAGES@LORDS@DADAYO@SECONDNAME"
-msgstr ""
-"Suchaj uwanie, <<PlayerLeader.FirstName{mj Ksi Balorw/moja Ksina Balorw}>>, "
-"grzmi gos, przenikajc cae twoje ciao, twj okres prbny dobieg koca! dam "
-"ofiary i pragn nikczemnego aktu za [evilact/], dokonanego przede mn, "
-"natychmiast. Staw si wic przede mn  osobicie! Nie przyjmuj posacw, "
-"rozumiesz? Do mnie, <<PlayerLeader.FirstName{mj/moja}>> sugo! Ba, ha, ha, ha!"
+msgstr "Demoniczna Ksiniczka Wyniszczenia^z"
 
 msgid "DLC@SECRETSOFTHEARCHMAGES@LORDS@DADAYO@TITLE"
 msgstr "Alfa"

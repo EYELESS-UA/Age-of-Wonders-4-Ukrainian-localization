@@ -1,0 +1,26 @@
+{
+  "$schema": "https://gitloc.dev/schemas/manifest.v1.json",
+  "team": [
+    {
+      "github_username": "EYELESS-UA",
+      "role": "coordinator",
+      "locales": [
+        "uk",
+        "en"
+      ]
+    }
+  ],
+  "assignments": [
+    {
+      "id": "task_lore_bhajif_bio",
+      "assignee": "EYELESS-UA",
+      "locale": "uk",
+      "file_id": "game",
+      "scope": {
+        "type": "key_prefix",
+        "value": "INTERFACE@LORE_CONCEPT@LORDS@BHAJIF_RACE@BIO"
+      },
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "https://gitloc.dev/schemas/glossary.v1.json",
+  "terms": [
+    {
+      "id": "term_war",
+      "source": "War",
+      "case_sensitive": false,
+      "translations": {
+        "uk": {
+          "primary": "Війна"
+        }
+      }
+    },
+    {
+      "id": "term_magic",
+      "source": "Magic",
+      "case_sensitive": false,
+      "translations": {
+        "uk": {
+          "primary": "Магія"
+        }
+      }
+    },
+    {
+      "id": "term_godir",
+      "source": "Godir",
+      "case_sensitive": false,
+      "translations": {
+        "uk": {
+          "primary": "Годір"
+        }
+      }
+    },
+    {
+      "id": "term_unit",
+      "source": "Unit",
+      "case_sensitive": false,
+      "translations": {
+        "uk": {
+          "primary": "Юніт"
+        }
+      }
+    }
+  ],
+  "updated_at": "2026-12-14T19:46:50Z"
+}
